@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "date_changed": "2026-11-12 17:34",
+  "date_changed": "2026-12-04 16:59",
   "announcements": [
+    {
+      "group_id": "26.12.04",
+      "date": "2026-12-04 00:00",
+      "default": {
+        "title": "#★ Sakura Discipline",
+        "content": "https://raw.githubusercontent.com/VeewoGames/NA2Announcements/master/announcements/26.12.04/en.md"
+      },
+      "zh-CN": {
+        "title": "#★ 樱花试炼",
+        "content": "https://raw.githubusercontent.com/VeewoGames/NA2Announcements/master/announcements/26.12.04/cn.md"
+      }
+    },
     {
       "group_id": "26.11.12",
       "date": "2026-11-12 00:00",
